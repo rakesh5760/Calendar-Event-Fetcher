@@ -1,4 +1,4 @@
-# Google Calendar Events Fetcher (Python)
+# Google Calendar Events Fetcher (Python 3.14)
 
 This project fetches events for a specific date from Google Calendar using the Google Calendar API.
 
