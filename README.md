@@ -28,7 +28,7 @@ project-folder/
 
 ## Prerequisites
 
-- Python 3.8+
+- Python 3.11+
 - Google account
 - Access to Google Cloud Console
 
